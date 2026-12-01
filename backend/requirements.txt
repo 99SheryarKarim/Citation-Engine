@@ -1,0 +1,9 @@
+# Runtime dependencies (tested with the versions in the comments, Python 3.11-3.12)
+fastapi>=0.115,<1          # 0.165.0
+uvicorn[standard]>=0.30    # 0.55.0
+pydantic>=2.7,<3           # 2.14.4
+pydantic-settings>=2.3,<3  # 2.16.3
+python-multipart>=0.0.9    # 0.0.34
+numpy>=1.26                # 2.5.4
+pypdf>=4.0                 # 6.17.0
+httpx>=0.27                # 0.29.0

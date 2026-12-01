@@ -1,0 +1,36 @@
+{"id": "r1", "type": "lexical", "question": "Who designed the Raft consensus algorithm?", "document": "raft_consensus.md", "evidence": ["Diego Ongaro and John Ousterhout"]}
+{"id": "r2", "type": "lexical", "question": "What range are Raft election timeouts randomly chosen from?", "document": "raft_consensus.md", "evidence": ["150 to 300 milliseconds"]}
+{"id": "r3", "type": "paraphrase", "question": "When is an entry in the replicated log considered safe to apply?", "document": "raft_consensus.md", "evidence": ["replicated it on a majority of the servers"]}
+{"id": "r4", "type": "paraphrase", "question": "How many machine failures can a five-node cluster survive?", "document": "raft_consensus.md", "evidence": ["tolerate two failures"]}
+{"id": "r5", "type": "lexical", "question": "What RPC does a leader use to send a snapshot to a lagging follower?", "document": "raft_consensus.md", "evidence": ["InstallSnapshot RPC"]}
+{"id": "r6", "type": "paraphrase", "question": "How does a server decide which of two logs is more recent?", "document": "raft_consensus.md", "evidence": ["comparing the index and term of the last entries"]}
+{"id": "w1", "type": "lexical", "question": "How many days per week can Northwind employees work remotely?", "document": "remote_work_policy.md", "evidence": ["up to three days per week"]}
+{"id": "w2", "type": "lexical", "question": "How much is the home office stipend?", "document": "remote_work_policy.md", "evidence": ["450 euros"]}
+{"id": "w3", "type": "paraphrase", "question": "What time window must staff be reachable regardless of location?", "document": "remote_work_policy.md", "evidence": ["10:00 to 15:00"]}
+{"id": "w4", "type": "paraphrase", "question": "How long can I work from another country each year?", "document": "remote_work_policy.md", "evidence": ["20 working days"]}
+{"id": "w5", "type": "lexical", "question": "Within what time must a lost or stolen device be reported?", "document": "remote_work_policy.md", "evidence": ["within 24 hours"]}
+{"id": "w6", "type": "paraphrase", "question": "Is there an allowance towards broadband and electricity bills?", "document": "remote_work_policy.md", "evidence": ["30 euros"]}
+{"id": "c1", "type": "lexical", "question": "What percentage of a coral's energy comes from zooxanthellae?", "document": "coral_reefs.txt", "evidence": ["up to 90 percent"]}
+{"id": "c2", "type": "lexical", "question": "What causes coral bleaching?", "document": "coral_reefs.txt", "evidence": ["expel the zooxanthellae"]}
+{"id": "c3", "type": "paraphrase", "question": "How much warmer than usual does the water need to be to whiten corals?", "document": "coral_reefs.txt", "evidence": ["1 degree Celsius above the normal summer maximum"]}
+{"id": "c4", "type": "lexical", "question": "How much has ocean acidity increased since the industrial revolution?", "document": "coral_reefs.txt", "evidence": ["30 percent increase in acidity"]}
+{"id": "c5", "type": "paraphrase", "question": "Which restoration method makes slow-growing corals grow faster?", "document": "coral_reefs.txt", "evidence": ["microfragmentation"]}
+{"id": "c6", "type": "lexical", "question": "How does the line intercept transect method work?", "document": "coral_reefs.txt", "evidence": ["line intercept transect"]}
+{"id": "s1", "type": "lexical", "question": "How long does it take to create a sourdough starter?", "document": "sourdough_guide.md", "evidence": ["five to ten days"]}
+{"id": "s2", "type": "paraphrase", "question": "What does the liquid layer on top of my starter mean?", "document": "sourdough_guide.md", "evidence": ["hooch"]}
+{"id": "s3", "type": "lexical", "question": "What hydration does a typical country loaf use?", "document": "sourdough_guide.md", "evidence": ["75 percent hydration"]}
+{"id": "s4", "type": "paraphrase", "question": "Why should flour and water rest before adding salt?", "document": "sourdough_guide.md", "evidence": ["allows the flour to hydrate fully"]}
+{"id": "s5", "type": "lexical", "question": "What temperature should the Dutch oven be preheated to?", "document": "sourdough_guide.md", "evidence": ["250 degrees Celsius for 45 minutes"]}
+{"id": "s6", "type": "paraphrase", "question": "Why is my bread heavy with small holes?", "document": "sourdough_guide.md", "evidence": ["under-fermented"]}
+{"id": "d1", "type": "lexical", "question": "How long are patient clinical records retained?", "document": "data_retention_policy.txt", "evidence": ["10 years after the last episode of care"]}
+{"id": "d2", "type": "lexical", "question": "How long are application logs kept?", "document": "data_retention_policy.txt", "evidence": ["Application logs are retained for 90 days"]}
+{"id": "d3", "type": "paraphrase", "question": "Can data be destroyed while litigation is pending?", "document": "data_retention_policy.txt", "evidence": ["must not be deleted"]}
+{"id": "d4", "type": "lexical", "question": "How long are daily backups retained?", "document": "data_retention_policy.txt", "evidence": ["retained for 35 days"]}
+{"id": "d5", "type": "paraphrase", "question": "How quickly must we respond when someone asks us to remove their personal information?", "document": "data_retention_policy.txt", "evidence": ["acknowledged within 3 working days"]}
+{"id": "d6", "type": "lexical", "question": "When do the automated deletion jobs run?", "document": "data_retention_policy.txt", "evidence": ["every Sunday at 02:00 UTC"]}
+{"id": "h1", "type": "lexical", "question": "What is the usable energy capacity of the HelioCell H10?", "document": "heliocell_h10_manual.pdf", "evidence": ["10 kilowatt-hours of usable energy"]}
+{"id": "h2", "type": "lexical", "question": "What does error code E12 mean?", "document": "heliocell_h10_manual.pdf", "evidence": ["E12 indicates"]}
+{"id": "h3", "type": "paraphrase", "question": "How much space must be left around the battery for airflow?", "document": "heliocell_h10_manual.pdf", "evidence": ["30 centimetres"]}
+{"id": "h4", "type": "paraphrase", "question": "How heavy is the battery unit?", "document": "heliocell_h10_manual.pdf", "evidence": ["115 kilogram"]}
+{"id": "h5", "type": "lexical", "question": "How long is the HelioCell warranty?", "document": "heliocell_h10_manual.pdf", "evidence": ["10 years from the date of installation"]}
+{"id": "h6", "type": "paraphrase", "question": "What happens to my home's power when the grid goes down?", "document": "heliocell_h10_manual.pdf", "evidence": ["disconnects the home from the grid within 200 milliseconds"]}

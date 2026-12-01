@@ -1,0 +1,31 @@
+CORAL REEF ECOLOGY: FIELD NOTES
+
+Introduction
+
+Coral reefs cover less than one percent of the ocean floor, yet they support roughly a quarter of all known marine species. Reefs are built by colonies of tiny animals called polyps, which secrete skeletons of calcium carbonate. Over thousands of years these skeletons accumulate into vast limestone structures. The Great Barrier Reef off the coast of Queensland, Australia, stretches for more than 2,300 kilometres and is the largest living structure on Earth.
+
+Symbiosis With Zooxanthellae
+
+Reef-building corals live in a mutualistic partnership with single-celled algae called zooxanthellae, which live inside the coral's tissues. The algae photosynthesise and supply the coral with up to 90 percent of its energy in the form of sugars. In exchange, the coral provides the algae with shelter and with nutrients such as nitrogen and phosphorus. The algae also give corals much of their vivid colour.
+
+Because the algae need sunlight, reef-building corals are mostly found in clear, shallow tropical waters less than 50 metres deep, where water temperatures typically range between 23 and 29 degrees Celsius.
+
+Coral Bleaching
+
+When water becomes too warm, corals expel the zooxanthellae from their tissues and turn completely white. This process is known as coral bleaching. A sustained rise of just 1 degree Celsius above the normal summer maximum for four weeks can trigger bleaching. Bleached corals are not dead, but they are starving and far more vulnerable to disease. If temperatures return to normal quickly, the algae can recolonise the coral and it may recover within several months.
+
+Scientists measure accumulated heat stress using a metric called Degree Heating Weeks. Values above 8 Degree Heating Weeks are associated with widespread bleaching and significant mortality.
+
+Ocean Acidification
+
+The ocean absorbs about a quarter of the carbon dioxide released by human activity. Dissolved carbon dioxide forms carbonic acid, lowering the pH of seawater. More acidic water reduces the availability of carbonate ions, making it harder for corals to build their skeletons. Since the industrial revolution, surface ocean pH has fallen by about 0.1 units, which corresponds to a 30 percent increase in acidity.
+
+Reef Restoration Techniques
+
+Coral gardening is one of the most widely used restoration methods. Small fragments of healthy coral are grown in underwater nurseries, often hanging from tree-shaped frames, and then transplanted onto degraded reefs after six to twelve months. Another technique, microfragmentation, involves cutting slow-growing massive corals into tiny pieces of about one square centimetre, which then grow up to 25 times faster than normal.
+
+Larval reseeding collects coral spawn during mass spawning events, rears the larvae in tanks and releases them over damaged areas.
+
+Monitoring Methods
+
+Reef health is commonly surveyed with the line intercept transect method, in which a diver swims along a measuring tape laid over the reef and records the organism found beneath each point. Citizen science programmes such as Reef Check train volunteer divers to collect standardised data.

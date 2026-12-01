@@ -1,0 +1,154 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 875 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 750 Td
+(HelioCell H10 Home Battery - Installation and Owner's Manual) Tj T*
+() Tj T*
+(1. Product Overview) Tj T*
+() Tj T*
+(The HelioCell H10 is a wall-mounted lithium iron phosphate \(LFP\) battery that stores) Tj T*
+(surplus electricity from rooftop solar panels for use in the evening or during a grid) Tj T*
+(outage. Each unit provides 10 kilowatt-hours of usable energy capacity and a continuous) Tj T*
+(power output of 5 kilowatts, with a peak output of 7.5 kilowatts for up to ten seconds) Tj T*
+(to start motors and compressors.) Tj T*
+() Tj T*
+(Up to four H10 units can be connected in parallel, giving a maximum system capacity of) Tj T*
+(40 kilowatt-hours. The round-trip efficiency of the battery is 94 percent, meaning that) Tj T*
+(94 percent of the energy used to charge the battery can be recovered when it is) Tj T*
+(discharged.) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 1336 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 750 Td
+(2. Safety Instructions) Tj T*
+() Tj T*
+(Installation must be carried out by a certified electrician. Do not install the battery) Tj T*
+(in a location exposed to direct sunlight, rain or flooding. The unit must not be) Tj T*
+(installed in a bedroom or in a habitable living space. Keep a clearance of at least 30) Tj T*
+(centimetres on each side of the unit and 50 centimetres above it to allow airflow.) Tj T*
+() Tj T*
+(If the battery emits smoke or an unusual smell, switch off the isolator, leave the area) Tj T*
+(and contact the emergency services. Do not attempt to open the battery enclosure, which) Tj T*
+(contains no user-serviceable parts.) Tj T*
+() Tj T*
+(3. Installation Requirements) Tj T*
+() Tj T*
+(The mounting wall must be able to support the 115 kilogram weight of the unit. The) Tj T*
+(ambient operating temperature range is minus 10 to plus 50 degrees Celsius; charging is) Tj T*
+(automatically paused below 0 degrees Celsius to protect the cells. The battery is rated) Tj T*
+(IP65, so it may be installed outdoors under a shelter.) Tj T*
+() Tj T*
+(The H10 connects to the home through the HelioCell Gateway, which must be installed next) Tj T*
+(to the main electricity meter. The Gateway communicates with the battery over a shielded) Tj T*
+(CAT6 cable no longer than 50 metres.) Tj T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 1117 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 750 Td
+(4. Operating Modes) Tj T*
+() Tj T*
+(Self-Consumption mode stores excess solar energy during the day and discharges it in the) Tj T*
+(evening, minimising the electricity imported from the grid. Time-of-Use mode charges the) Tj T*
+(battery from the grid when tariffs are cheapest, typically overnight, and discharges) Tj T*
+(during peak-price periods. Backup Reserve mode keeps a configurable percentage of) Tj T*
+(capacity, by default 20 percent, available exclusively for power outages.) Tj T*
+() Tj T*
+(During a grid outage the Gateway disconnects the home from the grid within 200) Tj T*
+(milliseconds and the battery continues to power backed-up circuits. Operating modes can) Tj T*
+(be changed at any time in the HelioCell mobile app.) Tj T*
+() Tj T*
+(5. Maintenance) Tj T*
+() Tj T*
+(The H10 requires no routine maintenance. Wipe the enclosure with a dry cloth every six) Tj T*
+(months and check that the ventilation clearances are free of leaves and debris. Firmware) Tj T*
+(updates are installed automatically over the internet between 01:00 and 04:00 local) Tj T*
+(time.) Tj T*
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 1217 >>
+stream
+BT
+/F1 11 Tf
+14 TL
+72 750 Td
+(6. Status Lights and Error Codes) Tj T*
+() Tj T*
+(A solid green light indicates normal operation. A pulsing blue light indicates that the) Tj T*
+(battery is charging. A solid amber light indicates that the battery is in standby) Tj T*
+(because it is fully charged or the temperature is outside the charging range. A flashing) Tj T*
+(red light indicates a fault.) Tj T*
+() Tj T*
+(Error code E07 indicates a loss of communication with the Gateway; check the CAT6 cable) Tj T*
+(connections. Error code E12 indicates that the internal cell temperature has exceeded 60) Tj T*
+(degrees Celsius and the battery has shut down to protect itself; improve ventilation and) Tj T*
+(wait for the unit to cool. Error code E21 indicates an insulation fault and requires a) Tj T*
+(visit from a certified installer.) Tj T*
+() Tj T*
+(7. Warranty) Tj T*
+() Tj T*
+(HelioCell warrants the H10 for 10 years from the date of installation or 6,000 full) Tj T*
+(charge cycles, whichever comes first. At the end of the warranty period the battery is) Tj T*
+(guaranteed to retain at least 70 percent of its original capacity. The warranty is void) Tj T*
+(if the unit is installed by an uncertified person.) Tj T*
+ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000140 00000 n 
+0000000237 00000 n 
+0000000363 00000 n 
+0000001289 00000 n 
+0000001415 00000 n 
+0000002803 00000 n 
+0000002929 00000 n 
+0000004098 00000 n 
+0000004226 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+5496
+%%EOF

@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+backend/data/
+backend/eval/results/*.json
+!backend/eval/results/reference_*.json
+
+# Node
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Env / OS
+.env
+.DS_Store

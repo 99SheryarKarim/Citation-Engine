@@ -1,0 +1,36 @@
+Helix Health Data Retention and Deletion Standard
+==================================================
+
+Document reference: SEC-STD-014. Version 3.2. Owner: Chief Information Security Officer.
+
+1. Purpose
+
+This standard defines how long Helix Health retains different categories of data and how data is securely deleted at the end of its retention period. It supports compliance with the General Data Protection Regulation (GDPR) and with national health record legislation.
+
+2. Retention Schedule
+
+Patient clinical records are retained for 10 years after the last episode of care. Records relating to children are retained until the patient's 25th birthday, or for 10 years after the last episode of care, whichever is later. Billing and payment records are retained for 7 years to satisfy tax requirements. Application logs are retained for 90 days, while security audit logs are retained for 2 years. Recordings of customer support calls are retained for 6 months unless they are subject to an open complaint. Recruitment files for unsuccessful candidates are deleted 12 months after the hiring decision.
+
+3. Legal Holds
+
+When litigation or a regulatory investigation is reasonably anticipated, the Legal department may place a legal hold on relevant data. Data under a legal hold must not be deleted, even if its retention period has expired. Legal holds are reviewed every 6 months and released in writing.
+
+4. Backups
+
+Encrypted backups are taken daily and retained for 35 days. Monthly backups are retained for one year. Deleted data may persist in backups until the backup expires; restored backups must have deletions re-applied before the system is returned to service.
+
+5. Secure Deletion Methods
+
+Electronic data on decommissioned hard drives must be destroyed using cryptographic erasure or physical shredding to a particle size of no more than 2 millimetres. Paper records containing personal data are disposed of through cross-cut shredding by an accredited contractor, who must provide a certificate of destruction. Cloud storage buckets are deleted using provider APIs and verified by an automated deletion report.
+
+6. Data Subject Erasure Requests
+
+Requests from individuals to erase their personal data must be acknowledged within 3 working days and completed within one calendar month. The Data Protection Officer may extend this by two further months for complex requests, in which case the individual must be informed of the extension and the reasons for it.
+
+7. Roles and Responsibilities
+
+Data owners are accountable for classifying their datasets and applying the correct retention period. The Security Operations team runs the automated deletion jobs every Sunday at 02:00 UTC. Internal Audit reviews compliance with this standard annually.
+
+8. Exceptions
+
+Exceptions to this standard must be requested through the risk register and approved by the Chief Information Security Officer. Approved exceptions are valid for a maximum of 12 months.

@@ -1,0 +1,14 @@
+[project]
+name = "hybrid-rag-citation-engine"
+version = "1.0.0"
+description = "Hybrid (BM25 + dense, RRF) document Q&A with grounded inline citations"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"
+filterwarnings = ["ignore::DeprecationWarning", "ignore:Using `httpx` with `starlette.testclient`"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"

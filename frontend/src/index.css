@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --paper: 246 247 244;
+  --surface: 255 255 255;
+  --ink: 27 36 51;
+  --muted: 91 101 118;
+  --rule: 217 221 227;
+  --lapis: 47 75 168;
+  --lapis-soft: 229 234 250;
+  --marker: 255 216 77;
+  --good: 31 122 77;
+  --warn: 166 106 0;
+  --bad: 178 52 52;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: 18 22 29;
+    --surface: 26 31 40;
+    --ink: 230 233 238;
+    --muted: 150 160 176;
+    --rule: 49 56 68;
+    --lapis: 142 166 255;
+    --lapis-soft: 36 45 76;
+    --marker: 214 170 20;
+    --good: 92 196 140;
+    --warn: 230 180 80;
+    --bad: 240 120 120;
+  }
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-paper font-sans text-ink antialiased;
+  font-size: 15px;
+}
+
+:focus-visible {
+  outline: 2px solid rgb(var(--lapis));
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* The highlighter stroke used for cited passages: the one loud element of the interface. */
+mark.marker {
+  color: inherit;
+  background: linear-gradient(
+    100deg,
+    rgb(var(--marker) / 0) 0.4%,
+    rgb(var(--marker) / 0.75) 2.5%,
+    rgb(var(--marker) / 0.6) 50%,
+    rgb(var(--marker) / 0.8) 97%,
+    rgb(var(--marker) / 0) 99.6%
+  );
+  border-radius: 0.2em 0.5em 0.3em 0.6em;
+  padding: 0.05em 0.15em;
+  margin: 0 -0.1em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+@media (prefers-color-scheme: dark) {
+  mark.marker {
+    color: rgb(255 250 230);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .marker-sweep {
+    animation: sweep 600ms ease-out both;
+    background-size: 200% 100%;
+  }
+  @keyframes sweep {
+    from {
+      background-size: 0% 100%;
+      background-repeat: no-repeat;
+    }
+    to {
+      background-size: 100% 100%;
+      background-repeat: no-repeat;
+    }
+  }
+}
+
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(var(--rule)) transparent;
+}

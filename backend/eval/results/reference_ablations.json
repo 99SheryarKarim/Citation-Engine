@@ -1,0 +1,862 @@
+{
+  "hashing": {
+    "by_k": {
+      "1": {
+        "k": 1,
+        "num_questions": 36,
+        "num_documents": 6,
+        "num_chunks": 52,
+        "embedder": "hashing-v1-768",
+        "config": {
+          "chunk_size": 800,
+          "chunk_overlap": 120,
+          "rrf_k": 60,
+          "candidate_pool": 40
+        },
+        "modes": {
+          "sparse": {
+            "hit_rate": 0.8611,
+            "mrr": 0.8611,
+            "precision": 0.8611,
+            "recall": 0.8611,
+            "ndcg": 0.8611,
+            "latency_ms_p50": 0.714,
+            "latency_ms_p95": 0.886
+          },
+          "dense": {
+            "hit_rate": 0.6944,
+            "mrr": 0.6944,
+            "precision": 0.6944,
+            "recall": 0.6944,
+            "ndcg": 0.6944,
+            "latency_ms_p50": 0.713,
+            "latency_ms_p95": 0.9
+          },
+          "hybrid": {
+            "hit_rate": 0.8056,
+            "mrr": 0.8056,
+            "precision": 0.8056,
+            "recall": 0.8056,
+            "ndcg": 0.8056,
+            "latency_ms_p50": 0.996,
+            "latency_ms_p95": 1.773
+          }
+        },
+        "by_type": {
+          "lexical": {
+            "sparse": 1.0,
+            "dense": 0.8,
+            "hybrid": 0.95
+          },
+          "paraphrase": {
+            "sparse": 0.6875,
+            "dense": 0.5625,
+            "hybrid": 0.625
+          }
+        },
+        "generation": {
+          "answer_rate": 0.6944,
+          "citation_precision": 1.0,
+          "mean_grounding": 1.0
+        },
+        "duration_s": 0.243
+      },
+      "3": {
+        "k": 3,
+        "num_questions": 36,
+        "num_documents": 6,
+        "num_chunks": 52,
+        "embedder": "hashing-v1-768",
+        "config": {
+          "chunk_size": 800,
+          "chunk_overlap": 120,
+          "rrf_k": 60,
+          "candidate_pool": 40
+        },
+        "modes": {
+          "sparse": {
+            "hit_rate": 0.9444,
+            "mrr": 0.8981,
+            "precision": 0.3148,
+            "recall": 0.9444,
+            "ndcg": 0.9101,
+            "latency_ms_p50": 0.703,
+            "latency_ms_p95": 1.029
+          },
+          "dense": {
+            "hit_rate": 0.8889,
+            "mrr": 0.7778,
+            "precision": 0.2963,
+            "recall": 0.8889,
+            "ndcg": 0.8062,
+            "latency_ms_p50": 0.713,
+            "latency_ms_p95": 0.926
+          },
+          "hybrid": {
+            "hit_rate": 0.9167,
+            "mrr": 0.8611,
+            "precision": 0.3056,
+            "recall": 0.9167,
+            "ndcg": 0.8757,
+            "latency_ms_p50": 1.009,
+            "latency_ms_p95": 1.295
+          }
+        },
+        "by_type": {
+          "lexical": {
+            "sparse": 1.0,
+            "dense": 1.0,
+            "hybrid": 1.0
+          },
+          "paraphrase": {
+            "sparse": 0.875,
+            "dense": 0.75,
+            "hybrid": 0.8125
+          }
+        },
+        "generation": {
+          "answer_rate": 0.7778,
+          "citation_precision": 0.9,
+          "mean_grounding": 1.0
+        },
+        "duration_s": 0.171
+      },
+      "5": {
+        "k": 5,
+        "num_questions": 36,
+        "num_documents": 6,
+        "num_chunks": 52,
+        "embedder": "hashing-v1-768",
+        "config": {
+          "chunk_size": 800,
+          "chunk_overlap": 120,
+          "rrf_k": 60,
+          "candidate_pool": 40
+        },
+        "modes": {
+          "sparse": {
+            "hit_rate": 1.0,
+            "mrr": 0.912,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.934,
+            "latency_ms_p50": 0.762,
+            "latency_ms_p95": 1.046
+          },
+          "dense": {
+            "hit_rate": 0.9167,
+            "mrr": 0.7833,
+            "precision": 0.1833,
+            "recall": 0.9167,
+            "ndcg": 0.817,
+            "latency_ms_p50": 0.753,
+            "latency_ms_p95": 1.191
+          },
+          "hybrid": {
+            "hit_rate": 1.0,
+            "mrr": 0.8806,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.9103,
+            "latency_ms_p50": 1.021,
+            "latency_ms_p95": 1.389
+          }
+        },
+        "by_type": {
+          "lexical": {
+            "sparse": 1.0,
+            "dense": 1.0,
+            "hybrid": 1.0
+          },
+          "paraphrase": {
+            "sparse": 1.0,
+            "dense": 0.8125,
+            "hybrid": 1.0
+          }
+        },
+        "generation": {
+          "answer_rate": 0.75,
+          "citation_precision": 0.931,
+          "mean_grounding": 1.0
+        },
+        "duration_s": 0.194
+      },
+      "10": {
+        "k": 10,
+        "num_questions": 36,
+        "num_documents": 6,
+        "num_chunks": 52,
+        "embedder": "hashing-v1-768",
+        "config": {
+          "chunk_size": 800,
+          "chunk_overlap": 120,
+          "rrf_k": 60,
+          "candidate_pool": 40
+        },
+        "modes": {
+          "sparse": {
+            "hit_rate": 1.0,
+            "mrr": 0.912,
+            "precision": 0.1,
+            "recall": 1.0,
+            "ndcg": 0.934,
+            "latency_ms_p50": 0.781,
+            "latency_ms_p95": 1.333
+          },
+          "dense": {
+            "hit_rate": 0.9722,
+            "mrr": 0.7899,
+            "precision": 0.0972,
+            "recall": 0.9722,
+            "ndcg": 0.8341,
+            "latency_ms_p50": 0.788,
+            "latency_ms_p95": 1.615
+          },
+          "hybrid": {
+            "hit_rate": 1.0,
+            "mrr": 0.8806,
+            "precision": 0.1,
+            "recall": 1.0,
+            "ndcg": 0.9103,
+            "latency_ms_p50": 1.061,
+            "latency_ms_p95": 1.577
+          }
+        },
+        "by_type": {
+          "lexical": {
+            "sparse": 1.0,
+            "dense": 1.0,
+            "hybrid": 1.0
+          },
+          "paraphrase": {
+            "sparse": 1.0,
+            "dense": 0.9375,
+            "hybrid": 1.0
+          }
+        },
+        "generation": {
+          "answer_rate": 0.8333,
+          "citation_precision": 0.875,
+          "mean_grounding": 1.0
+        },
+        "duration_s": 0.215
+      }
+    },
+    "rrf_k": {
+      "1": {
+        "hit_rate": 0.9444,
+        "mrr": 0.8681,
+        "precision": 0.1889,
+        "recall": 0.9444,
+        "ndcg": 0.8876,
+        "latency_ms_p50": 1.055,
+        "latency_ms_p95": 1.91
+      },
+      "10": {
+        "hit_rate": 0.9722,
+        "mrr": 0.8736,
+        "precision": 0.1944,
+        "recall": 0.9722,
+        "ndcg": 0.8984,
+        "latency_ms_p50": 1.186,
+        "latency_ms_p95": 1.432
+      },
+      "30": {
+        "hit_rate": 1.0,
+        "mrr": 0.8806,
+        "precision": 0.2,
+        "recall": 1.0,
+        "ndcg": 0.9103,
+        "latency_ms_p50": 1.007,
+        "latency_ms_p95": 1.183
+      },
+      "60": {
+        "hit_rate": 1.0,
+        "mrr": 0.8806,
+        "precision": 0.2,
+        "recall": 1.0,
+        "ndcg": 0.9103,
+        "latency_ms_p50": 1.034,
+        "latency_ms_p95": 1.222
+      },
+      "100": {
+        "hit_rate": 1.0,
+        "mrr": 0.8806,
+        "precision": 0.2,
+        "recall": 1.0,
+        "ndcg": 0.9103,
+        "latency_ms_p50": 1.052,
+        "latency_ms_p95": 1.41
+      },
+      "200": {
+        "hit_rate": 1.0,
+        "mrr": 0.8806,
+        "precision": 0.2,
+        "recall": 1.0,
+        "ndcg": 0.9103,
+        "latency_ms_p50": 1.159,
+        "latency_ms_p95": 2.551
+      }
+    },
+    "chunk_size": {
+      "300": {
+        "num_chunks": 97,
+        "modes": {
+          "sparse": {
+            "hit_rate": 0.8889,
+            "mrr": 0.7986,
+            "precision": 0.1778,
+            "recall": 0.8889,
+            "ndcg": 0.8212,
+            "latency_ms_p50": 0.749,
+            "latency_ms_p95": 0.897
+          },
+          "dense": {
+            "hit_rate": 0.8333,
+            "mrr": 0.7824,
+            "precision": 0.1667,
+            "recall": 0.8333,
+            "ndcg": 0.7953,
+            "latency_ms_p50": 0.73,
+            "latency_ms_p95": 0.976
+          },
+          "hybrid": {
+            "hit_rate": 0.8611,
+            "mrr": 0.8079,
+            "precision": 0.1722,
+            "recall": 0.8611,
+            "ndcg": 0.8212,
+            "latency_ms_p50": 1.039,
+            "latency_ms_p95": 1.316
+          }
+        }
+      },
+      "500": {
+        "num_chunks": 65,
+        "modes": {
+          "sparse": {
+            "hit_rate": 1.0,
+            "mrr": 0.9083,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.931,
+            "latency_ms_p50": 0.657,
+            "latency_ms_p95": 0.74
+          },
+          "dense": {
+            "hit_rate": 0.8889,
+            "mrr": 0.7778,
+            "precision": 0.1778,
+            "recall": 0.8889,
+            "ndcg": 0.8062,
+            "latency_ms_p50": 0.707,
+            "latency_ms_p95": 0.794
+          },
+          "hybrid": {
+            "hit_rate": 0.9444,
+            "mrr": 0.8704,
+            "precision": 0.1889,
+            "recall": 0.9444,
+            "ndcg": 0.8895,
+            "latency_ms_p50": 0.928,
+            "latency_ms_p95": 1.041
+          }
+        }
+      },
+      "800": {
+        "num_chunks": 52,
+        "modes": {
+          "sparse": {
+            "hit_rate": 1.0,
+            "mrr": 0.912,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.934,
+            "latency_ms_p50": 0.733,
+            "latency_ms_p95": 0.831
+          },
+          "dense": {
+            "hit_rate": 0.9167,
+            "mrr": 0.7833,
+            "precision": 0.1833,
+            "recall": 0.9167,
+            "ndcg": 0.817,
+            "latency_ms_p50": 0.721,
+            "latency_ms_p95": 0.819
+          },
+          "hybrid": {
+            "hit_rate": 1.0,
+            "mrr": 0.8806,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.9103,
+            "latency_ms_p50": 0.975,
+            "latency_ms_p95": 1.241
+          }
+        }
+      },
+      "1200": {
+        "num_chunks": 50,
+        "modes": {
+          "sparse": {
+            "hit_rate": 1.0,
+            "mrr": 0.9167,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.9376,
+            "latency_ms_p50": 0.695,
+            "latency_ms_p95": 0.853
+          },
+          "dense": {
+            "hit_rate": 0.9167,
+            "mrr": 0.8065,
+            "precision": 0.1833,
+            "recall": 0.9167,
+            "ndcg": 0.8345,
+            "latency_ms_p50": 0.693,
+            "latency_ms_p95": 0.77
+          },
+          "hybrid": {
+            "hit_rate": 1.0,
+            "mrr": 0.8981,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.9237,
+            "latency_ms_p50": 0.948,
+            "latency_ms_p95": 1.181
+          }
+        }
+      }
+    }
+  },
+  "minilm": {
+    "by_k": {
+      "1": {
+        "k": 1,
+        "num_questions": 36,
+        "num_documents": 6,
+        "num_chunks": 52,
+        "embedder": "st:sentence-transformers/all-MiniLM-L6-v2",
+        "config": {
+          "chunk_size": 800,
+          "chunk_overlap": 120,
+          "rrf_k": 60,
+          "candidate_pool": 40
+        },
+        "modes": {
+          "sparse": {
+            "hit_rate": 0.8611,
+            "mrr": 0.8611,
+            "precision": 0.8611,
+            "recall": 0.8611,
+            "ndcg": 0.8611,
+            "latency_ms_p50": 0.712,
+            "latency_ms_p95": 0.838
+          },
+          "dense": {
+            "hit_rate": 0.8333,
+            "mrr": 0.8333,
+            "precision": 0.8333,
+            "recall": 0.8333,
+            "ndcg": 0.8333,
+            "latency_ms_p50": 10.72,
+            "latency_ms_p95": 13.333
+          },
+          "hybrid": {
+            "hit_rate": 0.9167,
+            "mrr": 0.9167,
+            "precision": 0.9167,
+            "recall": 0.9167,
+            "ndcg": 0.9167,
+            "latency_ms_p50": 10.888,
+            "latency_ms_p95": 12.514
+          }
+        },
+        "by_type": {
+          "lexical": {
+            "sparse": 1.0,
+            "dense": 0.95,
+            "hybrid": 1.0
+          },
+          "paraphrase": {
+            "sparse": 0.6875,
+            "dense": 0.6875,
+            "hybrid": 0.8125
+          }
+        },
+        "generation": {
+          "answer_rate": 0.6944,
+          "citation_precision": 1.0,
+          "mean_grounding": 1.0
+        },
+        "duration_s": 7.942
+      },
+      "3": {
+        "k": 3,
+        "num_questions": 36,
+        "num_documents": 6,
+        "num_chunks": 52,
+        "embedder": "st:sentence-transformers/all-MiniLM-L6-v2",
+        "config": {
+          "chunk_size": 800,
+          "chunk_overlap": 120,
+          "rrf_k": 60,
+          "candidate_pool": 40
+        },
+        "modes": {
+          "sparse": {
+            "hit_rate": 0.9444,
+            "mrr": 0.8981,
+            "precision": 0.3148,
+            "recall": 0.9444,
+            "ndcg": 0.9101,
+            "latency_ms_p50": 0.732,
+            "latency_ms_p95": 0.833
+          },
+          "dense": {
+            "hit_rate": 0.9722,
+            "mrr": 0.8981,
+            "precision": 0.3241,
+            "recall": 0.9722,
+            "ndcg": 0.9173,
+            "latency_ms_p50": 10.078,
+            "latency_ms_p95": 12.1
+          },
+          "hybrid": {
+            "hit_rate": 1.0,
+            "mrr": 0.9537,
+            "precision": 0.3333,
+            "recall": 1.0,
+            "ndcg": 0.9656,
+            "latency_ms_p50": 10.324,
+            "latency_ms_p95": 12.098
+          }
+        },
+        "by_type": {
+          "lexical": {
+            "sparse": 1.0,
+            "dense": 1.0,
+            "hybrid": 1.0
+          },
+          "paraphrase": {
+            "sparse": 0.875,
+            "dense": 0.9375,
+            "hybrid": 1.0
+          }
+        },
+        "generation": {
+          "answer_rate": 0.7778,
+          "citation_precision": 0.871,
+          "mean_grounding": 1.0
+        },
+        "duration_s": 2.18
+      },
+      "5": {
+        "k": 5,
+        "num_questions": 36,
+        "num_documents": 6,
+        "num_chunks": 52,
+        "embedder": "st:sentence-transformers/all-MiniLM-L6-v2",
+        "config": {
+          "chunk_size": 800,
+          "chunk_overlap": 120,
+          "rrf_k": 60,
+          "candidate_pool": 40
+        },
+        "modes": {
+          "sparse": {
+            "hit_rate": 1.0,
+            "mrr": 0.912,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.934,
+            "latency_ms_p50": 0.73,
+            "latency_ms_p95": 0.876
+          },
+          "dense": {
+            "hit_rate": 1.0,
+            "mrr": 0.9051,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.9293,
+            "latency_ms_p50": 9.996,
+            "latency_ms_p95": 11.658
+          },
+          "hybrid": {
+            "hit_rate": 1.0,
+            "mrr": 0.9537,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.9656,
+            "latency_ms_p50": 10.535,
+            "latency_ms_p95": 11.774
+          }
+        },
+        "by_type": {
+          "lexical": {
+            "sparse": 1.0,
+            "dense": 1.0,
+            "hybrid": 1.0
+          },
+          "paraphrase": {
+            "sparse": 1.0,
+            "dense": 1.0,
+            "hybrid": 1.0
+          }
+        },
+        "generation": {
+          "answer_rate": 0.8056,
+          "citation_precision": 0.9032,
+          "mean_grounding": 1.0
+        },
+        "duration_s": 2.118
+      },
+      "10": {
+        "k": 10,
+        "num_questions": 36,
+        "num_documents": 6,
+        "num_chunks": 52,
+        "embedder": "st:sentence-transformers/all-MiniLM-L6-v2",
+        "config": {
+          "chunk_size": 800,
+          "chunk_overlap": 120,
+          "rrf_k": 60,
+          "candidate_pool": 40
+        },
+        "modes": {
+          "sparse": {
+            "hit_rate": 1.0,
+            "mrr": 0.912,
+            "precision": 0.1,
+            "recall": 1.0,
+            "ndcg": 0.934,
+            "latency_ms_p50": 0.826,
+            "latency_ms_p95": 1.091
+          },
+          "dense": {
+            "hit_rate": 1.0,
+            "mrr": 0.9051,
+            "precision": 0.1,
+            "recall": 1.0,
+            "ndcg": 0.9293,
+            "latency_ms_p50": 11.354,
+            "latency_ms_p95": 25.949
+          },
+          "hybrid": {
+            "hit_rate": 1.0,
+            "mrr": 0.9537,
+            "precision": 0.1,
+            "recall": 1.0,
+            "ndcg": 0.9656,
+            "latency_ms_p50": 11.268,
+            "latency_ms_p95": 16.651
+          }
+        },
+        "by_type": {
+          "lexical": {
+            "sparse": 1.0,
+            "dense": 1.0,
+            "hybrid": 1.0
+          },
+          "paraphrase": {
+            "sparse": 1.0,
+            "dense": 1.0,
+            "hybrid": 1.0
+          }
+        },
+        "generation": {
+          "answer_rate": 0.8333,
+          "citation_precision": 0.875,
+          "mean_grounding": 1.0
+        },
+        "duration_s": 2.503
+      }
+    },
+    "rrf_k": {
+      "1": {
+        "hit_rate": 1.0,
+        "mrr": 0.9398,
+        "precision": 0.2,
+        "recall": 1.0,
+        "ndcg": 0.9554,
+        "latency_ms_p50": 11.517,
+        "latency_ms_p95": 13.462
+      },
+      "10": {
+        "hit_rate": 1.0,
+        "mrr": 0.9537,
+        "precision": 0.2,
+        "recall": 1.0,
+        "ndcg": 0.9656,
+        "latency_ms_p50": 11.369,
+        "latency_ms_p95": 12.832
+      },
+      "30": {
+        "hit_rate": 1.0,
+        "mrr": 0.9537,
+        "precision": 0.2,
+        "recall": 1.0,
+        "ndcg": 0.9656,
+        "latency_ms_p50": 11.156,
+        "latency_ms_p95": 13.334
+      },
+      "60": {
+        "hit_rate": 1.0,
+        "mrr": 0.9537,
+        "precision": 0.2,
+        "recall": 1.0,
+        "ndcg": 0.9656,
+        "latency_ms_p50": 10.949,
+        "latency_ms_p95": 12.366
+      },
+      "100": {
+        "hit_rate": 1.0,
+        "mrr": 0.9537,
+        "precision": 0.2,
+        "recall": 1.0,
+        "ndcg": 0.9656,
+        "latency_ms_p50": 11.129,
+        "latency_ms_p95": 12.389
+      },
+      "200": {
+        "hit_rate": 1.0,
+        "mrr": 0.9537,
+        "precision": 0.2,
+        "recall": 1.0,
+        "ndcg": 0.9656,
+        "latency_ms_p50": 10.925,
+        "latency_ms_p95": 12.425
+      }
+    },
+    "chunk_size": {
+      "300": {
+        "num_chunks": 97,
+        "modes": {
+          "sparse": {
+            "hit_rate": 0.8889,
+            "mrr": 0.7986,
+            "precision": 0.1778,
+            "recall": 0.8889,
+            "ndcg": 0.8212,
+            "latency_ms_p50": 0.77,
+            "latency_ms_p95": 0.905
+          },
+          "dense": {
+            "hit_rate": 0.9444,
+            "mrr": 0.8426,
+            "precision": 0.1889,
+            "recall": 0.9444,
+            "ndcg": 0.869,
+            "latency_ms_p50": 11.153,
+            "latency_ms_p95": 12.348
+          },
+          "hybrid": {
+            "hit_rate": 0.9444,
+            "mrr": 0.8611,
+            "precision": 0.1889,
+            "recall": 0.9444,
+            "ndcg": 0.8829,
+            "latency_ms_p50": 11.208,
+            "latency_ms_p95": 12.492
+          }
+        }
+      },
+      "500": {
+        "num_chunks": 65,
+        "modes": {
+          "sparse": {
+            "hit_rate": 1.0,
+            "mrr": 0.9083,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.931,
+            "latency_ms_p50": 0.749,
+            "latency_ms_p95": 0.855
+          },
+          "dense": {
+            "hit_rate": 1.0,
+            "mrr": 0.8898,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.9178,
+            "latency_ms_p50": 10.895,
+            "latency_ms_p95": 12.385
+          },
+          "hybrid": {
+            "hit_rate": 1.0,
+            "mrr": 0.9583,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.9692,
+            "latency_ms_p50": 11.226,
+            "latency_ms_p95": 12.384
+          }
+        }
+      },
+      "800": {
+        "num_chunks": 52,
+        "modes": {
+          "sparse": {
+            "hit_rate": 1.0,
+            "mrr": 0.912,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.934,
+            "latency_ms_p50": 0.841,
+            "latency_ms_p95": 0.999
+          },
+          "dense": {
+            "hit_rate": 1.0,
+            "mrr": 0.9051,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.9293,
+            "latency_ms_p50": 11.503,
+            "latency_ms_p95": 13.043
+          },
+          "hybrid": {
+            "hit_rate": 1.0,
+            "mrr": 0.9537,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.9656,
+            "latency_ms_p50": 11.649,
+            "latency_ms_p95": 13.327
+          }
+        }
+      },
+      "1200": {
+        "num_chunks": 50,
+        "modes": {
+          "sparse": {
+            "hit_rate": 1.0,
+            "mrr": 0.9167,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.9376,
+            "latency_ms_p50": 0.755,
+            "latency_ms_p95": 0.905
+          },
+          "dense": {
+            "hit_rate": 1.0,
+            "mrr": 0.9213,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.9415,
+            "latency_ms_p50": 10.939,
+            "latency_ms_p95": 12.514
+          },
+          "hybrid": {
+            "hit_rate": 1.0,
+            "mrr": 0.9537,
+            "precision": 0.2,
+            "recall": 1.0,
+            "ndcg": 0.9656,
+            "latency_ms_p50": 10.788,
+            "latency_ms_p95": 13.182
+          }
+        }
+      }
+    }
+  }
+}

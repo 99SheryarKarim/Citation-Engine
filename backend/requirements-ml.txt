@@ -1,0 +1,5 @@
+# Optional: neural embeddings (EMBEDDING_BACKEND=sentence-transformers) and cross-encoder
+# re-ranking (RERANKER=cross-encoder). Pulls in PyTorch; for CPU-only installs use:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+-r requirements.txt
+sentence-transformers>=3.0  # 6.3.0
